@@ -1,0 +1,1 @@
+## Tá rapazeada seguinte, você tomem conta deste repositório, para não dar caos, lembrem de separar as branchs e ramos pra não desorganizar ou explodir o projeto
